@@ -3,105 +3,198 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SiteName · 一句话介绍</title>
-<meta name="description" content="可以直接部署到 GitHub Pages 的静态站点模板。">
-<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<title>Sonicove · iOS 第三方音乐播放器</title>
+<meta name="description" content="Sonicove 是一款 iOS 第三方音乐播放器，聚合网易云音乐与 QQ 音乐的歌单同步与播放，Swift + SwiftUI 原生实现，开源。">
+<meta property="og:title" content="Sonicove · iOS 第三方音乐播放器">
+<meta property="og:description" content="网易云音乐与 QQ 音乐，一个播放器。Swift + SwiftUI，开源免费。">
+<meta property="og:image" content="assets/appicon.png">
+<link rel="icon" href="assets/appicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/appicon.png">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 
 <header class="nav">
   <a class="brand" href="#top">
-    <img src="assets/icon.svg" alt="" width="28" height="28">
-    <span>SiteName</span>
+    <img src="assets/appicon.png" alt="" width="28" height="28">
+    <span>Sonicove</span>
   </a>
   <nav>
     <a href="#features">功能</a>
-    <a href="#shots">截图</a>
+    <a href="#all">清单</a>
     <a href="#install">安装</a>
+    <a href="#build">自建</a>
   </nav>
 </header>
 
 <main id="top">
 
   <section class="hero">
-    <img class="hero-icon" src="assets/icon.svg" alt="图标" width="96" height="96">
-    <h1>SiteName</h1>
-    <p class="tagline">好的东西，没有「围墙」。</p>
-    <p class="sub">一句话说明这个项目是干什么的、面向谁、解决什么问题。</p>
+    <img class="hero-icon" src="assets/appicon.png" alt="Sonicove 图标" width="104" height="104">
+    <h1>Sonicove</h1>
+    <p class="tagline">网易云与 QQ 音乐，一个播放器。</p>
+    <p class="sub">iOS 第三方音乐播放器。网易云音乐与 QQ 音乐的歌单、收藏、搜索和播放收进同一套原生界面，Swift + SwiftUI 写成。</p>
     <div class="cta">
-      <a class="btn primary" href="#install">下载</a>
-      <a class="btn ghost" href="https://github.com/USERNAME/REPO">查看源码</a>
+      <a class="btn primary" href="https://github.com/xuni-xiaoyu/Sonicove/releases/latest">下载 IPA</a>
+      <a class="btn ghost" href="https://github.com/xuni-xiaoyu/Sonicove">查看源码</a>
     </div>
-    <p class="meta">跨平台 · 开源免费</p>
+    <p class="meta">iOS 16+ · MIT 开源 · v1.7.53</p>
   </section>
 
   <section class="band">
     <p class="band-title">已接入</p>
     <ul class="chips">
-      <li>平台 A</li>
-      <li>平台 B</li>
-      <li>平台 C</li>
-      <li>平台 D</li>
+      <li>网易云音乐</li>
+      <li>QQ 音乐</li>
     </ul>
+    <p class="chips-note">酷狗 / 酷我 / 咪咕 的图标资源已预留，功能尚未接入。</p>
   </section>
 
-  <section id="features" class="section">
-    <h2>核心功能</h2>
-    <p class="lead">两三句话说明为什么值得用。</p>
-    <div class="grid">
-      <article class="card"><h3>特性一</h3><p>这里写这个特性解决了什么痛点，一句话即可。</p></article>
-      <article class="card"><h3>特性二</h3><p>这里写第二个亮点，尽量具体。</p></article>
-      <article class="card"><h3>特性三</h3><p>这里写第三个亮点。</p></article>
-      <article class="card"><h3>特性四</h3><p>这里写第四个亮点。</p></article>
-      <article class="card"><h3>特性五</h3><p>这里写第五个亮点。</p></article>
-      <article class="card"><h3>隐私</h3><p>数据只保存在本地，不上传服务器。</p></article>
+  <section class="section">
+    <div class="stats">
+      <div class="stat"><b>63</b><span>项已实现功能</span></div>
+      <div class="stat"><b>2</b><span>个音源平台</span></div>
+      <div class="stat"><b>9</b><span>套全局主题色</span></div>
+      <div class="stat"><b>4</b><span>种进度条样式</span></div>
     </div>
   </section>
 
-  <section id="shots" class="section">
-    <h2>界面预览</h2>
-    <p class="lead">替换 <code>assets/</code> 里的图片即可，保持文件名不变。</p>
-    <div class="shots">
-      <figure><div class="ph">截图 1</div><figcaption>首页</figcaption></figure>
-      <figure><div class="ph">截图 2</div><figcaption>详情页</figcaption></figure>
-      <figure><div class="ph">截图 3</div><figcaption>设置</figcaption></figure>
+  <section id="features" class="section">
+    <h2>核心能力</h2>
+    <p class="lead">不是套壳网页，是原生 SwiftUI 写的播放器。</p>
+    <div class="grid">
+      <article class="card">
+        <h3>双平台聚合</h3>
+        <p>网易云扫码登录、QQ 扫码授权或 Cookie 导入，两套账号独立管理，发现页、搜索、音乐库一键切换。</p>
+      </article>
+      <article class="card">
+        <h3>歌单与收藏同步</h3>
+        <p>网易云与 QQ 的歌单、收藏、听歌排行双向同步，VIP / SVIP 标识照常显示，本地歌单也能自建。</p>
+      </article>
+      <article class="card">
+        <h3>歌词系统</h3>
+        <p>逐行滚动高亮、点击跳转、翻译显示、3D 立体倾斜、模糊起始距离，色盘和渐变起止色全部可调。</p>
+      </article>
+      <article class="card">
+        <h3>播放器手感</h3>
+        <p>抖音式上下滑动切歌、动态封面取色、圆形封面自动旋转、DJ 节奏脉冲光效，底部控制栏位置可拖。</p>
+      </article>
+      <article class="card">
+        <h3>播放核心</h3>
+        <p>0.5x–2.0x 倍速、三种循环模式、队列插队与滑动删除、睡眠定时、锁屏与控制中心、后台播放。</p>
+      </article>
+      <article class="card">
+        <h3>外观自定义</h3>
+        <p>9 套主题色、4 种全局 UI 样式、4 种进度条、自定义壁纸库，浅色深色跟随系统。</p>
+      </article>
+      <article class="card">
+        <h3>评论与分享</h3>
+        <p>上滑呼出网易云 / QQ 评论区，原生系统分享面板带歌曲链接与歌名歌手，歌手主页直达热门歌曲与专辑。</p>
+      </article>
+      <article class="card">
+        <h3>数据在本机</h3>
+        <p>登录凭证与播放历史只保存在设备上，不经过任何第三方服务器。</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="all" class="section">
+    <h2>完整功能清单</h2>
+    <p class="lead">共 63 项，按模块分组。逐条对照 <a href="https://github.com/xuni-xiaoyu/Sonicove/blob/main/FEATURES.md">FEATURES.md</a>。</p>
+    <div class="grid">
+      <article class="card">
+        <h3>平台与账号</h3>
+        <p>双平台切换 · 网易云扫码 / 网页登录 · QQ 扫码授权 / Cookie 导入 · 统一登录面板 · 歌单收藏排行同步 · VIP 标识</p>
+      </article>
+      <article class="card">
+        <h3>发现页</h3>
+        <p>每日推荐 · 排行榜（飙升 / 新歌 / 原创 / 热歌 + QQ 榜）· 推荐歌单 · 歌单广场 · 平台胶囊选择器 · 下拉刷新 · 页面缓存</p>
+      </article>
+      <article class="card">
+        <h3>搜索</h3>
+        <p>歌曲 / 歌手 / 专辑搜索 · 即时联想防抖 · 热门搜索榜 · 搜索历史 · 平台切换</p>
+      </article>
+      <article class="card">
+        <h3>音乐库</h3>
+        <p>我的歌单（新建 / 删除 / 加歌 / 同步官网）· QQ 歌单收藏同步 · 本机歌单 · 最近播放（清空 / 单条删除）</p>
+      </article>
+      <article class="card">
+        <h3>播放</h3>
+        <p>进度拖动与 ±15 秒 · 三种循环 · 倍速 0.5–2.0x · 队列插队 / 删除 · 睡眠定时 · 缓冲与失败提示 · 锁屏 / 控制中心 / 后台</p>
+      </article>
+      <article class="card">
+        <h3>播放器界面</h3>
+        <p>封面取色 · 封面飞入动画 · 圆形封面 · 上下滑动切歌 · 控制栏自定义布局 · 4 种进度条 · 脉冲光效 · 评论区 · 分享 · 歌手主页 · 收藏</p>
+      </article>
+      <article class="card">
+        <h3>歌词</h3>
+        <p>逐行高亮放大 · 点击跳转 · 翻译 · 色盘与渐变自定义 · 发光强度 · 模糊距离与强度 · 3D 倾斜 · 字号行距缩放 · 对齐与偏移 · 长按多选复制</p>
+      </article>
+      <article class="card">
+        <h3>个性化</h3>
+        <p>9 套主题色 · 跟随系统 / 浅色 / 深色 · 4 种 UI 样式 · 自定义壁纸库 · 全局背景同步</p>
+      </article>
     </div>
   </section>
 
   <section id="install" class="section">
     <h2>下载安装</h2>
+    <p class="lead">官方发布的是<strong>无签名 IPA</strong>，需要自己用 Apple ID 重签。</p>
     <div class="grid two">
       <article class="card">
-        <h3>桌面端</h3>
-        <p class="dim">macOS 15+ / Windows 11</p>
+        <h3>① 取安装包</h3>
+        <p class="dim">Sonicove-unsigned.ipa</p>
         <ol>
-          <li>下载 <code>App-x.y.z.zip</code> 并解压。</li>
-          <li>首次打开被拦截时，去系统设置里允许。</li>
+          <li>打开 <a href="https://github.com/xuni-xiaoyu/Sonicove/releases/latest">Releases</a>，下载最新版的 <code>Sonicove-unsigned.ipa</code>。</li>
+          <li>或在 Actions 里手动跑 <strong>Build Unsigned IPA</strong> 工作流自行产出。</li>
         </ol>
-        <a class="btn primary" href="https://github.com/USERNAME/REPO/releases">下载</a>
+        <a class="btn primary" href="https://github.com/xuni-xiaoyu/Sonicove/releases/latest">前往 Releases</a>
       </article>
       <article class="card">
-        <h3>移动端</h3>
+        <h3>② 重签安装</h3>
         <p class="dim">iOS / iPadOS 16+</p>
         <ol>
-          <li>下载 <code>App-iOS-x.y.z.ipa</code>。</li>
-          <li>用 AltStore 或 SideStore 以你自己的 Apple ID 签名安装。</li>
+          <li>用 AltStore、Sideloadly 以你自己的 Apple ID 签名安装。</li>
+          <li>越狱或 TrollStore 环境可直接安装，无需重签。</li>
+          <li>免费开发者证书 7 天到期，重签即可继续用。</li>
         </ol>
-        <a class="btn primary" href="https://github.com/USERNAME/REPO/releases">下载</a>
       </article>
+    </div>
+  </section>
+
+  <section id="build" class="section">
+    <h2>自己构建</h2>
+    <p class="lead">工程用 XcodeGen 生成，需要 macOS + Xcode。</p>
+    <article class="card">
+      <h3>三步跑起来</h3>
+      <pre><code>brew install xcodegen
+xcodegen generate
+open Sonicove.xcodeproj</code></pre>
+      <p class="dim" style="margin-top:14px">命令行构建无签名 App：</p>
+      <pre><code>xcodebuild -project Sonicove.xcodeproj -scheme Sonicove \
+  -configuration Release -sdk iphoneos -derivedDataPath build \
+  CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build</code></pre>
+    </article>
+  </section>
+
+  <section class="section">
+    <div class="callout">
+      <strong>说明</strong>
+      <p>音乐版权归各平台所有，本项目不提供任何音源，仅用于个人学习研究，禁止商业及非法用途。</p>
     </div>
   </section>
 
 </main>
 
 <footer>
-  <p>以 AGPL-3.0-or-later 授权发布</p>
+  <p>以 MIT 许可发布</p>
   <p class="links">
-    <a href="https://github.com/USERNAME/REPO">源码</a>
-    <a href="https://github.com/USERNAME/REPO/releases">版本发布</a>
+    <a href="https://github.com/xuni-xiaoyu/Sonicove">源码</a>
+    <a href="https://github.com/xuni-xiaoyu/Sonicove/blob/main/FEATURES.md">功能清单</a>
+    <a href="https://github.com/xuni-xiaoyu/Sonicove/releases">版本发布</a>
+    <a href="https://github.com/xuni-xiaoyu/Sonicove/blob/main/CHANGELOG.md">更新日志</a>
   </p>
-  <p class="dim small">© 2026 SiteName</p>
+  <p class="dim small">© 2026 Sonicove</p>
 </footer>
 
 </body>
